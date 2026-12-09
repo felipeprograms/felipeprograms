@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Olá! Eu sou Felipe Fernandes 👋
+# Olá! Eu sou Felipe Fernandes 
 
 ### Desenvolvedor em formação | Análise e Desenvolvimento de Sistemas
 
